@@ -10,14 +10,18 @@ import Portfolio from './Portfolio/Portfolio'
 import Contact from './Contact/Contact'
 
 const rout= createBrowserRouter([
-  {path:'' ,element : <Layout/> , children :[
+  {path:'/' ,element : <Layout/> , children :[
     {index : true, element : <Home/>} ,
-    {path : 'about' , element : <About/>} ,
-    {path : 'portfolio' , element : <Portfolio/>} ,
-    {path : 'contact' , element : <Contact/>} ,
+    {path : '/about' , element : <About/>} ,
+    {path : '/portfolio' , element : <Portfolio/>} ,
+    {path : '/contact' , element : <Contact/>} ,
   ]
   }
-])
+  
+],
+{
+  basename: "/react1",
+})
 function App() {
   
 
